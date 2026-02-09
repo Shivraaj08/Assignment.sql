@@ -1,0 +1,36 @@
+CREATE TABLE Students (
+    Student_id INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Age INT,
+    Department VARCHAR(50),
+    City VARCHAR(50)
+);
+INSERT INTO Students VALUES
+(1, 'Shivraj', 23, 'E&TC', 'Sangli'),
+(2, 'Vaibhav', 23, 'IT', 'Pune'),
+(3, 'Tushar', 19, 'E&TC', 'Delhi'),
+(4, 'Shubham', 22, 'ECE', 'Pune'),
+(5, 'Rohan', 24, 'IT', 'Kolhapur');
+CREATE TABLE Courses (
+    Course_id INT PRIMARY KEY,
+    Course_name VARCHAR(50),
+    Duration INT,
+    Fees INT
+);
+INSERT INTO Courses VALUES
+(101, 'Python', 3, 5000),
+(102, 'Java', 4, 7000),
+(103, 'MySQL', 2, 3000),
+(104, 'Networking', 6, 10000);
+
+SELECT * FROM Students
+WHERE Department = 'IT' AND City = 'Pune';
+
+SELECT * FROM Students
+WHERE City = 'Pune' OR City = 'Delhi';
+
+SELECT * FROM Students
+ORDER BY Age ASC;
+
+SELECT * FROM Students
+WHERE Name LIKE 'S%';
